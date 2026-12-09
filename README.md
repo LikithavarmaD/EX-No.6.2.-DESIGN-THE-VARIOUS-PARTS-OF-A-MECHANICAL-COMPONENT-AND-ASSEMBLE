@@ -24,22 +24,16 @@ The inserted elements update with changes to the original design
 Select the objects to modify then specify the distance or angle. Use set pivot to reposition the manipulator
 
 ## PROCEDURE:
-### STEP 1: 
- Identifying the given model.
 
-### STEP 2: Importing the components.
-Firstly, we import all the necessary parts into the assembly project. Here, we use Finger, gear linkage, Secondary Linkage, Base. For, Importing the components into the project, we use the insert derive option in the Insert>Insert Derive.
+1. Identify the model parts: Examine the assembly model and locate the Finger, Gear Linkage, Secondary Linkage, and Base. Check how the components are shaped and note which Base slot each part belongs in. This makes it easier to choose the correct parts and alignment points later.
 
-### STEP 3: 
-We place the base model onto the X-Y plane.
+2. Import the components: In the assembly project, use Insert > Insert Derive to add the Finger, Gear Linkage, Secondary Linkage, and Base. Bring in each part needed for the assembly and check that it appears in the workspace. Keep the parts easy to see so you can select them during alignment.
 
-### STEP 4: Aligning the components
-Then we align the imported, Gear linkage model, in its respective slot of the base.
-For aligning the component onto the base, we use the align option, available in Modify>Align.
-For aligning the component onto the base, we first select the “from” coordinates then we select the “To” coordinates in the given base model. At first, the model might not align properly, so, we use the flip option to bring the component to the desired position.
+3. Position the Base: Place the Base on the XY plane to establish the assembly’s starting position. Orient it so the slots for the other parts are visible. The Base will act as the reference when you position the linkages and finger.
 
-### STEP 5: 
-We follow the same steps for aligning the components onto their respective      slots on the base component.
+4. Align the Gear Linkage: Open Modify > Align and select the “From” coordinates on the Gear Linkage. Then select the matching “To” coordinates in the Gear Linkage’s slot on the Base. Check the preview before confirming; if the part points the wrong way, use Flip to reverse its orientation.
+
+5. Align the other components: Repeat the Align operation for the Finger and Secondary Linkage, matching each part’s “From” coordinates with the correct “To” coordinates on the Base. Use Flip if either component faces the wrong direction. Once all parts are positioned, review the assembly to make sure each one sits in its intended slot.
 
 ### Note: 
 If the components do not fit properly into the slots, it can be moved into the slot using the Move option.
